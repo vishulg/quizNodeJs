@@ -3,7 +3,13 @@ import PropTypes from 'prop-types';
 
 class Home extends React.Component {
   render() {
-    return "Home"
+    return (
+      <div>
+        <h1>Quiz</h1>
+        <input type="text" placeholder="Enter Name" />
+        <a href="/quiz">Start</a>
+      </div>
+    )
   }
 }
 

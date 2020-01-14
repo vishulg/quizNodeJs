@@ -3,7 +3,12 @@ import PropTypes from 'prop-types';
 
 class Admin extends React.Component {
   render() {
-    return "Admin"
+    return (
+        <div>
+            <a href="/addQuestion">Add Questions</a>
+            <a href="/allResults">See results</a>
+        </div>
+    )
   }
 }
 

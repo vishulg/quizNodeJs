@@ -5,7 +5,7 @@ class Admin extends React.Component {
   render() {
     return (
         <div>
-            <a href="/addQuestion">Add Questions</a>
+            <a href="/addQuiz">Add Quiz</a>
             <a href="/allResults">See results</a>
         </div>
     )

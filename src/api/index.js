@@ -61,3 +61,14 @@ export async function addResult(params) {
     }
   });
 };
+
+export async function getResults() {
+  const response = await fetch('http://localhost:7000/result/getAll/', {
+    method: "GET",
+    headers: {
+      'Content-Type': 'application/json'
+    },
+  })
+  const data = await response.json(); 
+  return data;
+}

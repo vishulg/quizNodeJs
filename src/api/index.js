@@ -57,7 +57,7 @@ export async function addResult(params) {
   await postData('http://localhost:7000/result/save/', params)
   .then((data) => {
     if(data) {
-      console.log(data)
+      window.location.href = 'http://'+window.location.host+'/userResult';
     }
   });
 };
@@ -68,6 +68,18 @@ export async function getResults() {
     headers: {
       'Content-Type': 'application/json'
     },
+  })
+  const data = await response.json(); 
+  return data;
+}
+
+export async function getUserResults(params) {
+  const response = await fetch('http://localhost:7000/result/getOne/', {
+    method: "POST",
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(params)
   })
   const data = await response.json(); 
   return data;

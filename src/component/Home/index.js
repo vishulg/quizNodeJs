@@ -18,6 +18,8 @@ class Home extends React.Component {
         categories: res,
       })
     });
+    sessionStorage.removeItem('user_id');
+    sessionStorage.removeItem('quiz_id');
   }
 
   nameChange = (event) => {

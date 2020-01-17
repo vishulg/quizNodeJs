@@ -1,6 +1,7 @@
 import * as React from 'react';
 import PropTypes from 'prop-types';
 import { getResults } from '../../api';
+import Logout from '../Logout';
 
 class AllResults extends React.Component {
   constructor(props) {
@@ -21,26 +22,29 @@ class AllResults extends React.Component {
   render() {
     const { results } = this.state;
     return (
-      <table>
-        <thead>
-          <tr>
-            <th>Sr No.</th>
-            <th>Name</th>
-            <th>Category</th>
-            <th>Result</th>
-          </tr>
-        </thead>
-        <tbody>
-          {results.map((item,index) => (
-            <tr key={index}>
-              <td>{index+1}</td>
-              <td>{item.user_id.name}</td>
-              <td>{item.quiz_id.category}</td>
-              <td>{item.result}</td>
+      <div>
+        <table>
+          <thead>
+            <tr>
+              <th>Sr No.</th>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Result</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {results.map((item,index) => (
+              <tr key={index}>
+                <td>{index+1}</td>
+                <td>{item.user_id.name}</td>
+                <td>{item.quiz_id.category}</td>
+                <td>{item.result}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <Logout />
+      </div>
     )
   }
 }

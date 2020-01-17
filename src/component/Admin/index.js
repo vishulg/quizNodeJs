@@ -1,5 +1,6 @@
 import * as React from 'react';
 import PropTypes from 'prop-types';
+import Logout from '../Logout';
 
 class Admin extends React.Component {
   render() {
@@ -7,6 +8,7 @@ class Admin extends React.Component {
         <div>
             <a href="/addQuiz">Add Quiz</a>
             <a href="/allResults">See results</a>
+            <Logout />
         </div>
     )
   }

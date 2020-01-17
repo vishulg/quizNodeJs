@@ -2,20 +2,7 @@ import * as React from 'react';
 import PropTypes from 'prop-types';
 import { addQuiz } from '../../api';
 import Question from '../Question';
-
-// const Question = `
-// <input type="text" placeholder="Question" onChange={this.change}/>
-// <input type="text" placeholder="Option 1"/>
-// <input type="text" placeholder="Option 2"/>
-// <input type="text" placeholder="Option 3"/>
-// <input type="text" placeholder="Option 4"/>
-// <select>
-//   <option value={0} >Choose</option>
-//   <option value={1} >1</option>
-//   <option value={2} >2</option>
-//   <option value={3} >3</option>
-//   <option value={4} >4</option>
-// </select>`;
+import Logout from '../Logout';
 
 class AddQuiz extends React.Component {
   constructor(props) {
@@ -83,6 +70,7 @@ class AddQuiz extends React.Component {
         </div>
         <button type="button" onClick={this.addQuestion}>Add 1 Question</button>
         <button type="button" onClick={this.save}>Save</button>
+        <Logout />
       </div>
     )
   }

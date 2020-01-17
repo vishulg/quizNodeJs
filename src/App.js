@@ -8,6 +8,10 @@ import AddQuiz from './component/AddQuiz';
 import AllResults from './component/AllResults';
 import Quiz from './component/Quiz';
 import UserResult from './component/UserResult';
+import Login from './component/Login';
+import Auth from './Auth';
+
+const auth = new Auth();
 
 class App extends React.Component {
   render() {
@@ -15,12 +19,13 @@ class App extends React.Component {
         <Router history={createBrowserHistory()}>
           <Switch>
               <Route exact path="/home" component={Home} />
+              <Route path="/login" component={() => <Login auth={auth} />} />
               <Route path="/admin" component={Admin} />
               <Route path="/addQuiz" component={AddQuiz} />
               <Route path="/allResults" component={AllResults} />
               <Route path="/quiz" component={Quiz} />
               <Route path="/userResult" component={UserResult} />
-              <Redirect from="*" to="/home" />
+              {/* <Redirect from="*" to="/home" /> */}
           </Switch>
        </Router>
       );

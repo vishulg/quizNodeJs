@@ -10,6 +10,7 @@ import Quiz from './component/Quiz';
 import UserResult from './component/UserResult';
 import Login from './component/Login';
 import Auth from './Auth';
+import Callback from './component/Callback';
 
 const auth = new Auth();
 
@@ -25,7 +26,8 @@ class App extends React.Component {
               <Route path="/allResults" component={AllResults} />
               <Route path="/quiz" component={Quiz} />
               <Route path="/userResult" component={UserResult} />
-              {/* <Redirect from="*" to="/home" /> */}
+              <Route path="/callback" component={Callback} />
+              <Redirect from="*" to="/home" />
           </Switch>
        </Router>
       );

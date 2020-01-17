@@ -5,7 +5,7 @@ export default class Auth {
         domain: "vishulg.au.auth0.com",
         clientID: "M8xgY30xwW6ldaHjDBX586IHq6EjTmXE",
         redirectUri: "http://localhost:3000/callback",
-        audience: "https://vishulg.au.auth0.com",
+        audience: "https://vishulg.au.auth0.com/userinfo",
         responseType: "token id_token",
         scope: "openid"
     })

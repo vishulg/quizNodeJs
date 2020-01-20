@@ -1,0 +1,23 @@
+.home {
+    height: -webkit-fill-available;
+    /* background: #03A9F4; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.home__heading {
+    margin: 0px 0px 40px;
+    text-align: center;
+    font-size: 50px;
+    color: #fffaf0;
+}
+
+.home__form {
+    width: 300px;
+}
+
+.home__form--margin {
+    margin: 10px 0;
+}

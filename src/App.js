@@ -1,5 +1,4 @@
 import React from 'react';
-import './App.css';
 import { Router, Route, Switch, Redirect } from "react-router";
 import { createBrowserHistory } from 'history';
 import Home from './component/Home';

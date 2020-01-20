@@ -3,6 +3,7 @@ import PropTypes from 'prop-types';
 import { addQuiz } from '../../api';
 import Question from '../Question';
 import Logout from '../Logout';
+import '../common.css';
 
 class AddQuiz extends React.Component {
   constructor(props) {
@@ -68,7 +69,7 @@ class AddQuiz extends React.Component {
             <Question key={index} onChange={this.onChange} index={index} />
           ))}
         </div>
-        <button type="button" onClick={this.addQuestion}>Add 1 Question</button>
+        <button className="btn" type="button" onClick={this.addQuestion}>Add 1 Question</button>
         <button type="button" onClick={this.save}>Save</button>
         <Logout />
       </div>

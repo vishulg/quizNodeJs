@@ -14,7 +14,7 @@ export const addQuiz = async (params) => {
   await postData('http://localhost:7000/quiz/save/', params)
   .then((data) => {
     if(data) {
-     console.log(data);
+      window.location.href = 'http://'+window.location.host+'/admin';
     }
   });
 };

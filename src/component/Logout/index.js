@@ -1,4 +1,6 @@
 import * as React from 'react';
+import './logout.css';
+import '../common.css';
 
 export default class Logout extends React.Component {
 
@@ -11,7 +13,7 @@ export default class Logout extends React.Component {
 
     render() {
         return(
-            <button onClick={this.logout}>Log Out</button>
+            <button className="btn btn--danger logout__button" onClick={this.logout}>Log Out</button>
         )
     }
 }

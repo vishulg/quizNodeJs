@@ -1,6 +1,8 @@
 import * as React from 'react';
 import PropTypes from 'prop-types';
 import { getQuiz, addResult } from '../../api';
+import './quiz.css';
+import '../common.css';
 
 class Quiz extends React.Component {
   constructor(props) {
@@ -63,17 +65,17 @@ class Quiz extends React.Component {
   render() {
     const { questions } = this.state;
     return (
-      <div>
+      <div className="quiz">
         {questions.map((item, index) => 
-          <div key={item._id}>
-              <p>{item.question}</p>
+          <div className="quiz__question" key={item._id}>
+              <label className="quiz__question__label">{item.question}</label>
               <input type="radio" name={item._id} value={1} onClick={(e) => this.onChange(e, index)} /> {item.option1} <br />
               <input type="radio" name={item._id} value={2} onClick={(e) => this.onChange(e, index)} /> {item.option2} <br />
               <input type="radio" name={item._id} value={3} onClick={(e) => this.onChange(e, index)} /> {item.option3} <br />
               <input type="radio" name={item._id} value={4} onClick={(e) => this.onChange(e, index)} /> {item.option4} <br />
           </div>
         )}
-        <button type="button" onClick={this.endQuiz}>End</button>
+        <button className="btn btn--primary quiz__btn--margin" type="button" onClick={this.endQuiz}>End</button>
       </div>
     )
   }

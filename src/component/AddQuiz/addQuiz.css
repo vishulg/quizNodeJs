@@ -1,0 +1,20 @@
+.addQuiz {
+	width: 600px;
+	margin: auto;
+    padding-top: 100px;
+}
+.addQuiz__btn--primary {
+	margin: 20px auto;
+}
+
+.addQuiz__btn--success {
+	position: fixed;
+	width: 200px;
+	top: 10px;
+	right: 10%;
+}
+
+.addQuiz__category {
+    margin-bottom: 40px;
+}
+

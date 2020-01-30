@@ -1,6 +1,8 @@
 import * as React from 'react';
 import PropTypes from 'prop-types';
 import { getUserResults } from '../../api';
+import './userresult.css';
+import '../common.css';
 
 class UserResult extends React.Component {
   constructor(props) {
@@ -24,9 +26,9 @@ class UserResult extends React.Component {
   render() {
     const { results } = this.state;
     return (
-      <div>
+      <div className="result">
         <h1>You got {results.result}</h1>
-        <a href="/home">Go to Home</a>
+        <a className="btn btn--primary result__link" href="/home">Go to Home</a>
       </div>
     )
   }

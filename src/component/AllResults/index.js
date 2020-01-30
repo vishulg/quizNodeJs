@@ -2,6 +2,7 @@ import * as React from 'react';
 import PropTypes from 'prop-types';
 import { getResults } from '../../api';
 import Logout from '../Logout';
+import './allResults.css';
 
 class AllResults extends React.Component {
   constructor(props) {
@@ -23,7 +24,7 @@ class AllResults extends React.Component {
     const { results } = this.state;
     return (
       <div>
-        <table>
+        <table className="table">
           <thead>
             <tr>
               <th>Sr No.</th>

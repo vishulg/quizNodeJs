@@ -1,0 +1,10 @@
+.result {
+	position: fixed;
+    left: calc(50% - 120px);
+	top: 40vh;
+	text-align: center;
+}
+
+.result__link {
+	text-decoration: none;
+}

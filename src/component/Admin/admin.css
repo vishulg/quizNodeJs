@@ -1,0 +1,14 @@
+.admin {
+    position: fixed;
+    left: calc(50% - 410px);
+    top: calc(50vh - 26px);
+}
+.admin__btn {
+	width: 400px;
+	text-decoration: none;
+    font-size: 25px;
+    font-family: sans-serif;
+}
+.admin__btn--add {
+	margin-right: 20px;
+}

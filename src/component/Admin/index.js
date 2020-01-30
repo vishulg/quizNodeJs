@@ -1,25 +1,19 @@
 import * as React from 'react';
-import PropTypes from 'prop-types';
 import Logout from '../Logout';
+import '../common.css';
+import './admin.css';
+
 
 class Admin extends React.Component {
   render() {
     return (
-        <div>
-            <a href="/addQuiz">Add Quiz</a>
-            <a href="/allResults">See results</a>
+        <div className="admin">
+            <a className="btn btn--primary admin__btn admin__btn--add" href="/addQuiz">Add Quiz</a>
+            <a className="btn btn--primary admin__btn admin__btn--results" href="/allResults">See results</a>
             <Logout />
         </div>
     )
   }
 }
-
-Admin.propTypes = {
-  className: PropTypes.string,
-};
-
-Admin.defaultProps = {
-  className: '',
-};
 
 export default Admin;

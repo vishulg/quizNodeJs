@@ -1,0 +1,20 @@
+.quiz {
+	width: 50%;
+	margin: auto;
+	padding-top: 70px;
+}
+.quiz__question {
+	padding: 20px;
+	background: cadetblue;
+	margin-bottom: 10px;
+	border: 1px solid transparent;
+}
+
+.quiz__question__label {
+	display: block;
+	margin-bottom: 10px;
+}
+
+.quiz__btn--margin {
+	margin: 20px 0 40px;
+}
